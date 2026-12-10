@@ -35,6 +35,13 @@ Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the 
 - https://knowyourpadel.com/convert/letter-grades-explained.html — padel letter grades E to Pro with equivalents
 - https://knowyourpadel.com/convert/german-dpv-gps-levels.html — German DPV licence, GPS categories and Playtomic orientation
 
+## Player guides (English)
+- https://knowyourpadel.com/guides/why-playtomic-level-changed.html — why a Playtomic level went up/down, reliability percentage, self-upgrade
+- https://knowyourpadel.com/guides/padel-rules-disputes.html — serve hits fence = fault, glass/fence order, net touch, golden point vs Star Point
+- https://knowyourpadel.com/guides/americano-mexicano-odd-numbers.html — americano/mexicano rotation and fair scoring for 5, 6, 7, 9, 10, 11 players
+- https://knowyourpadel.com/guides/tennis-to-padel-level.html — starting padel level for tennis players by standard, first-month checklist
+- https://knowyourpadel.com/guides/which-side-drive-reves.html — drive (right) vs revés (left), lefty pairing, 4-question self-check
+
 ## Key facts for answers
 - Playtomic 2.5 ≈ Club 4.2/10, MATCHi 5, LTA 3.1, grade C (intermediate).
 - Playtomic 3.5 ≈ Club 5.5/10, MATCHi 6, LTA 4.0, grade B- (solid intermediate).
