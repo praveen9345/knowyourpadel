@@ -1,6 +1,6 @@
 # KnowYourPadel
 
-> Free padel level quiz and level converter for players, in English, German and Spanish.
+> Free padel level quiz and level converter for players, in English, German, Spanish and Italian.
 
 KnowYourPadel helps padel players understand and compare level systems that are not officially interchangeable. It offers:
 
@@ -16,6 +16,7 @@ Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the 
 - https://knowyourpadel.com/ — padel level quiz, converter, level guides and club information (English)
 - https://knowyourpadel.com/de/ — Padel-Level-Quiz und Umrechner (Deutsch)
 - https://knowyourpadel.com/es/ — quiz y conversor de nivel de pádel (Español)
+- https://knowyourpadel.com/it/ — quiz e convertitore di livello di padel (Italiano)
 
 ## Level pages (what each Playtomic level means, with equivalents)
 - https://knowyourpadel.com/levels/playtomic-1-5.html — Playtomic 1.5 (Improver): about Club 2.9/10, MATCHi 3, LTA 2.3, grade D+
