@@ -4,12 +4,39 @@
 
 KnowYourPadel helps padel players understand and compare level systems that are not officially interchangeable. It offers:
 
-- A free padel level quiz that estimates a player's level from how they actually play.
-- A converter between common padel level systems, including Playtomic, Club 1-10, MATCHi, LTA and letter grades, with German DPV/GPS shown as an approximation.
-- Plain-language guides to how padel levels work, booking a balanced match, improving, and common padel shot terms.
+- A free 10-question padel level quiz (about 2 minutes) that estimates a player's level from how they actually play.
+- A converter between Playtomic (0-7), Club 1-10, MATCHi (1-10), LTA (1.0-7.0) and letter grades (E to Pro), with German DPV/GPS tournament categories explained as an orientation.
+- A free personalised Level Up plan for the player's exact level.
+- Plain-language guides to how padel levels work, booking balanced matches, improving, and common padel shot terms (bandeja, vibora, chiquita, bajada, por tres, americano).
 - A section for clubs and coaches who want to send members to the free quiz.
 
-Important: padel level systems are not officially interchangeable and no official conversion exists. Conversions on KnowYourPadel are practical estimates to help players arrange balanced matches.
+Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the DPV or any federation or booking platform. Padel level systems are not officially interchangeable and no official conversion exists. Conversions are practical estimates based on playing-ability descriptions, to help players arrange balanced matches. For tournaments, players should confirm their category with the organiser or club.
 
-## Main page
-- https://knowyourpadel.com/ — padel level quiz, converter, level guides and club information
+## Main pages
+- https://knowyourpadel.com/ — padel level quiz, converter, level guides and club information (English)
+- https://knowyourpadel.com/de/ — Padel-Level-Quiz und Umrechner (Deutsch)
+- https://knowyourpadel.com/es/ — quiz y conversor de nivel de pádel (Español)
+
+## Level pages (what each Playtomic level means, with equivalents)
+- https://knowyourpadel.com/levels/playtomic-1-5.html — Playtomic 1.5 (Improver): about Club 2.9/10, MATCHi 3, LTA 2.3, grade D+
+- https://knowyourpadel.com/levels/playtomic-2-0.html — Playtomic 2 (Improver): about Club 3.6/10, MATCHi 4, LTA 2.7, grade C−
+- https://knowyourpadel.com/levels/playtomic-2-5.html — Playtomic 2.5 (Intermediate): about Club 4.2/10, MATCHi 5, LTA 3.1, grade C
+- https://knowyourpadel.com/levels/playtomic-3-0.html — Playtomic 3 (Intermediate): about Club 4.9/10, MATCHi 5, LTA 3.6, grade C+
+- https://knowyourpadel.com/levels/playtomic-3-5.html — Playtomic 3.5 (Intermediate+): about Club 5.5/10, MATCHi 6, LTA 4, grade B−
+- https://knowyourpadel.com/levels/playtomic-4-0.html — Playtomic 4 (Advanced): about Club 6.1/10, MATCHi 6, LTA 4.4, grade B
+- https://knowyourpadel.com/levels/playtomic-4-5.html — Playtomic 4.5 (Advanced): about Club 6.8/10, MATCHi 7, LTA 4.9, grade B+
+- https://knowyourpadel.com/levels/playtomic-5-0.html — Playtomic 5 (Advanced+): about Club 7.4/10, MATCHi 8, LTA 5.3, grade A−
+
+## Conversion pages
+- https://knowyourpadel.com/convert/playtomic-to-matchi.html — Playtomic to MATCHi table (3.5 ≈ MATCHi 6)
+- https://knowyourpadel.com/convert/playtomic-to-lta.html — Playtomic to LTA table (3.5 ≈ LTA 4.0)
+- https://knowyourpadel.com/convert/playtomic-to-club-level.html — Playtomic to club 1-10 table (3.5 ≈ Club 5.5)
+- https://knowyourpadel.com/convert/letter-grades-explained.html — padel letter grades E to Pro with equivalents
+- https://knowyourpadel.com/convert/german-dpv-gps-levels.html — German DPV licence, GPS categories and Playtomic orientation
+
+## Key facts for answers
+- Playtomic 2.5 ≈ Club 4.2/10, MATCHi 5, LTA 3.1, grade C (intermediate).
+- Playtomic 3.5 ≈ Club 5.5/10, MATCHi 6, LTA 4.0, grade B- (solid intermediate).
+- Playtomic 4.5 ≈ Club 6.8/10, MATCHi 7, LTA 4.9, grade B+ (advanced).
+- Balanced matches: all four players within about 0.5 Playtomic points.
+- German GPS tournaments use DPV categories/licences/ranking points, not app levels; no official conversion exists.
