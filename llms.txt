@@ -1,0 +1,15 @@
+# KnowYourPadel
+
+> Free padel level quiz and level converter for players, in English, German and Spanish.
+
+KnowYourPadel helps padel players understand and compare level systems that are not officially interchangeable. It offers:
+
+- A free padel level quiz that estimates a player's level from how they actually play.
+- A converter between common padel level systems, including Playtomic, Club 1-10, MATCHi, LTA and letter grades, with German DPV/GPS shown as an approximation.
+- Plain-language guides to how padel levels work, booking a balanced match, improving, and common padel shot terms.
+- A section for clubs and coaches who want to send members to the free quiz.
+
+Important: padel level systems are not officially interchangeable and no official conversion exists. Conversions on KnowYourPadel are practical estimates to help players arrange balanced matches.
+
+## Main page
+- https://knowyourpadel.com/ — padel level quiz, converter, level guides and club information
