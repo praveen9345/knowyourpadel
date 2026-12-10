@@ -92,7 +92,7 @@ button{min-height:48px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(10,35,22,.96);backdrop-filter:blur(8px);color:#fff}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
-.logo{font-family:'Barlow Condensed';font-weight:800;font-size:26px;letter-spacing:.03em;text-decoration:none;color:#fff;line-height:1}
+.logo{font-family:'Barlow Condensed';font-weight:800;font-size:26px;letter-spacing:.03em;text-decoration:none;color:#fff;line-height:1;display:inline-flex;align-items:center;gap:10px}.logo img{width:38px;height:38px;border-radius:10px;display:block}
 .logo span{color:var(--lime)}
 .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .nav a{color:#d9ecd9;text-decoration:none;font-weight:600;font-size:14px;padding:10px 10px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px}
@@ -202,7 +202,7 @@ footer a{color:var(--lime)}
 <body>
 <header class="topbar">
  <div class="wrap topbar-in">
-  <a class="logo" href="#top">KNOW<span>YOUR</span>PADEL</a>
+  <a class="logo" href="#top"><img src="/logo.svg" alt="KnowYourPadel logo" width="38" height="38">KNOW<span>YOUR</span>PADEL</a>
   <nav class="nav" aria-label="Main">
    <a href="#quiz">Quiz</a><a href="#converter" data-i18n="nav.converter">Converter</a><a href="#levels" data-i18n="nav.levels">All levels</a><a href="#guides" data-i18n="nav.guides">Guides</a><a href="#clubs" data-i18n="nav.clubs">For clubs</a><a href="#plan">Level Up — Free</a>
   </nav>
