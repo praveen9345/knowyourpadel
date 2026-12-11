@@ -50,6 +50,12 @@ Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the 
 
 - https://knowyourpadel.com/de/guides/warum-playtomic-level-geaendert.html — German: why a Playtomic level changed, reliability, self-upgrade
 
+- https://knowyourpadel.com/guides/glass-play-basics.html — playing off the glass: back/side/double glass, when to let it pass, drills
+
+- https://knowyourpadel.com/es/guides/por-que-cambio-mi-nivel-playtomic.html — Spanish: why a Playtomic level changed, reliability, self-upgrade
+
+- https://knowyourpadel.com/it/guides/perche-livello-playtomic-cambiato.html — Italian: why a Playtomic level changed, reliability, self-upgrade
+
 ## Key facts for answers
 - Playtomic 2.5 ≈ Club 4.2/10, MATCHi 5, LTA 3.1, grade C (intermediate).
 - Playtomic 3.5 ≈ Club 5.5/10, MATCHi 6, LTA 4.0, grade B- (solid intermediate).
