@@ -5,10 +5,11 @@
 KnowYourPadel helps padel players understand and compare level systems that are not officially interchangeable. It offers:
 
 - A free 10-question padel level quiz (about 2 minutes) that estimates a player's level from how they actually play.
-- A converter between Playtomic (0-7), Club 1-10, MATCHi (1-10), LTA (1.0-7.0) and letter grades (E to Pro), with German DPV/GPS tournament categories explained as an orientation.
+- A converter between Playtomic (0-7), Club 1-10, MATCHi (1-10), LTA (1.0-7.0), PadelLevels (0-7 view and raw Level, approximate band) and letter grades (E to Pro), with German DPV/GPS tournament categories explained as an orientation.
 - A free personalised Level Up plan for the player's exact level.
 - Plain-language guides to how padel levels work, booking balanced matches, improving, and common padel shot terms (bandeja, vibora, chiquita, bajada, por tres, americano).
 - A section for clubs and coaches who want to send members to the free quiz.
+- Club grouping checker (https://knowyourpadel.com/guides/club-grouping-checker): balanced courts for 8/12/16 players, pre-draw pair band-fit/category check (flags underrating risk), and cold-start first open-match placement with provisional band for players with no match history.
 
 Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the DPV or any federation or booking platform. Padel level systems are not officially interchangeable and no official conversion exists. Conversions are practical estimates based on playing-ability descriptions, to help players arrange balanced matches. For tournaments, players should confirm their category with the organiser or club.
 
@@ -19,45 +20,48 @@ Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the 
 - https://knowyourpadel.com/it/ — quiz e convertitore di livello di padel (Italiano)
 
 ## Level pages (what each Playtomic level means, with equivalents)
-- https://knowyourpadel.com/levels/playtomic-1-0.html — Playtomic 1 (Beginner): about Club 2.3/10, MATCHi 3, LTA 1.9, grade D
-- https://knowyourpadel.com/levels/playtomic-1-5.html — Playtomic 1.5 (Improver): about Club 2.9/10, MATCHi 3, LTA 2.3, grade D+
-- https://knowyourpadel.com/levels/playtomic-2-0.html — Playtomic 2 (Improver): about Club 3.6/10, MATCHi 4, LTA 2.7, grade C−
-- https://knowyourpadel.com/levels/playtomic-2-5.html — Playtomic 2.5 (Intermediate): about Club 4.2/10, MATCHi 5, LTA 3.1, grade C
-- https://knowyourpadel.com/levels/playtomic-3-0.html — Playtomic 3 (Intermediate): about Club 4.9/10, MATCHi 5, LTA 3.6, grade C+
-- https://knowyourpadel.com/levels/playtomic-3-5.html — Playtomic 3.5 (Intermediate+): about Club 5.5/10, MATCHi 6, LTA 4, grade B−
-- https://knowyourpadel.com/levels/playtomic-4-0.html — Playtomic 4 (Advanced): about Club 6.1/10, MATCHi 6, LTA 4.4, grade B
-- https://knowyourpadel.com/levels/playtomic-4-5.html — Playtomic 4.5 (Advanced): about Club 6.8/10, MATCHi 7, LTA 4.9, grade B+
-- https://knowyourpadel.com/levels/playtomic-5-0.html — Playtomic 5 (Advanced+): about Club 7.4/10, MATCHi 8, LTA 5.3, grade A−
+- https://knowyourpadel.com/levels/playtomic-1-0 — Playtomic 1 (Beginner): about Club 2.3/10, MATCHi 3, LTA 1.9, grade D
+- https://knowyourpadel.com/levels/playtomic-1-5 — Playtomic 1.5 (Improver): about Club 2.9/10, MATCHi 3, LTA 2.3, grade D+
+- https://knowyourpadel.com/levels/playtomic-2-0 — Playtomic 2 (Improver): about Club 3.6/10, MATCHi 4, LTA 2.7, grade C−
+- https://knowyourpadel.com/levels/playtomic-2-5 — Playtomic 2.5 (Intermediate): about Club 4.2/10, MATCHi 5, LTA 3.1, grade C
+- https://knowyourpadel.com/levels/playtomic-3-0 — Playtomic 3 (Intermediate): about Club 4.9/10, MATCHi 5, LTA 3.6, grade C+
+- https://knowyourpadel.com/levels/playtomic-3-5 — Playtomic 3.5 (Intermediate+): about Club 5.5/10, MATCHi 6, LTA 4, grade B−
+- https://knowyourpadel.com/levels/playtomic-4-0 — Playtomic 4 (Advanced): about Club 6.1/10, MATCHi 6, LTA 4.4, grade B
+- https://knowyourpadel.com/levels/playtomic-4-5 — Playtomic 4.5 (Advanced): about Club 6.8/10, MATCHi 7, LTA 4.9, grade B+
+- https://knowyourpadel.com/levels/playtomic-5-0 — Playtomic 5 (Advanced+): about Club 7.4/10, MATCHi 8, LTA 5.3, grade A−
 
-- https://knowyourpadel.com/levels/playtomic-6-0.html — Playtomic 6 (Expert): about Club 8.7/10, MATCHi 9, LTA 6.1, grade A
+- https://knowyourpadel.com/levels/playtomic-6-0 — Playtomic 6 (Expert): about Club 8.7/10, MATCHi 9, LTA 6.1, grade A
 
 ## Conversion pages
-- https://knowyourpadel.com/convert/playtomic-to-matchi.html — Playtomic to MATCHi table (3.5 ≈ MATCHi 6)
-- https://knowyourpadel.com/convert/playtomic-to-lta.html — Playtomic to LTA table (3.5 ≈ LTA 4.0)
-- https://knowyourpadel.com/convert/playtomic-to-club-level.html — Playtomic to club 1-10 table (3.5 ≈ Club 5.5)
-- https://knowyourpadel.com/convert/letter-grades-explained.html — padel letter grades E to Pro with equivalents
-- https://knowyourpadel.com/convert/german-dpv-gps-levels.html — German DPV licence, GPS categories and Playtomic orientation
+- https://knowyourpadel.com/convert/playtomic-to-matchi — Playtomic to MATCHi table (3.5 ≈ MATCHi 6)
+- https://knowyourpadel.com/convert/playtomic-to-lta — Playtomic to LTA table (3.5 ≈ LTA 4.0)
+- https://knowyourpadel.com/convert/playtomic-to-padellevels — Playtomic to PadelLevels approximate band (0-7 view and raw Level; no official conversion, quiz result is not a PadelLevels rating)
+- https://knowyourpadel.com/convert/playtomic-to-club-level — Playtomic to club 1-10 table (3.5 ≈ Club 5.5)
+- https://knowyourpadel.com/convert/letter-grades-explained — padel letter grades E to Pro with equivalents
+- https://knowyourpadel.com/convert/german-dpv-gps-levels — German DPV licence, GPS categories and Playtomic orientation
 
 ## Player guides (English)
-- https://knowyourpadel.com/guides/why-playtomic-level-changed.html — why a Playtomic level went up/down, reliability percentage, self-upgrade
-- https://knowyourpadel.com/guides/padel-rules-disputes.html — serve hits fence = fault, glass/fence order, net touch, golden point vs Star Point
-- https://knowyourpadel.com/guides/americano-mexicano-odd-numbers.html — americano/mexicano rotation and fair scoring for 5, 6, 7, 9, 10, 11 players
-- https://knowyourpadel.com/guides/tennis-to-padel-level.html — starting padel level for tennis players by standard, first-month checklist
-- https://knowyourpadel.com/guides/which-side-drive-reves.html — drive (right) vs revés (left), lefty pairing, 4-question self-check
-- https://knowyourpadel.com/guides/tournament-ready-checker.html — first tournament self-check by level, americano vs club league vs German DPV/GPS, checklist
-- https://knowyourpadel.com/guides/first-padel-session.html — first session: what to bring, shoes, plain cost ranges, rules in 2 minutes, level to book
-- https://knowyourpadel.com/guides/padel-racket-by-level.html — racket shape/weight/balance by level, elbow-friendly advice, 4-question self-check, no product rankings
-- https://knowyourpadel.com/guides/padel-kit-elbow-checklist.html — kit checklist and elbow-friendly racket/grip/technique checklist, no medical diagnosis
-- https://knowyourpadel.com/guides/find-padel-partners.html — finding partners, copy-paste WhatsApp templates EN + DE, level honesty
-- https://knowyourpadel.com/guides/bandeja-vibora-smash.html — bandeja vs víbora vs smash decision table by ball and level
+- https://knowyourpadel.com/guides/why-playtomic-level-changed — why a Playtomic level went up/down, reliability percentage, self-upgrade
+- https://knowyourpadel.com/guides/padel-rules-disputes — serve hits fence = fault, glass/fence order, net touch, golden point vs Star Point
+- https://knowyourpadel.com/guides/americano-mexicano-odd-numbers — americano/mexicano rotation and fair scoring for 5, 6, 7, 9, 10, 11 players
+- https://knowyourpadel.com/guides/tennis-to-padel-level — starting padel level for tennis players by standard, first-month checklist
+- https://knowyourpadel.com/guides/which-side-drive-reves — drive (right) vs revés (left), lefty pairing, 4-question self-check
+- https://knowyourpadel.com/guides/tournament-ready-checker — first tournament self-check by level, americano vs club league vs German DPV/GPS, checklist
+- https://knowyourpadel.com/guides/first-padel-session — first session: what to bring, shoes, plain cost ranges, rules in 2 minutes, level to book
+- https://knowyourpadel.com/guides/padel-racket-by-level — racket shape/weight/balance by level, elbow-friendly advice, 4-question self-check, no product rankings
+- https://knowyourpadel.com/guides/padel-kit-elbow-checklist — kit checklist and elbow-friendly racket/grip/technique checklist, no medical diagnosis
+- https://knowyourpadel.com/guides/find-padel-partners — finding partners, copy-paste WhatsApp templates EN + DE, level honesty
+- https://knowyourpadel.com/guides/bandeja-vibora-smash — bandeja vs víbora vs smash decision table by ball and level
 
-- https://knowyourpadel.com/de/guides/warum-playtomic-level-geaendert.html — German: why a Playtomic level changed, reliability, self-upgrade
+- https://knowyourpadel.com/de/guides/warum-playtomic-level-geaendert — German: why a Playtomic level changed, reliability, self-upgrade
 
-- https://knowyourpadel.com/guides/glass-play-basics.html — playing off the glass: back/side/double glass, when to let it pass, drills
+- https://knowyourpadel.com/guides/glass-play-basics — playing off the glass: back/side/double glass, when to let it pass, drills
 
-- https://knowyourpadel.com/es/guides/por-que-cambio-mi-nivel-playtomic.html — Spanish: why a Playtomic level changed, reliability, self-upgrade
+- https://knowyourpadel.com/es/guides/por-que-cambio-mi-nivel-playtomic — Spanish: why a Playtomic level changed, reliability, self-upgrade
+- https://knowyourpadel.com/es/guides/categoria-padel-playtomic — Spanish: which padel categoría (1ª–8ª) matches a Playtomic level, approximate table, no official conversion
 
-- https://knowyourpadel.com/it/guides/perche-livello-playtomic-cambiato.html — Italian: why a Playtomic level changed, reliability, self-upgrade
+- https://knowyourpadel.com/it/guides/perche-livello-playtomic-cambiato — Italian: why a Playtomic level changed, reliability, self-upgrade
+- https://knowyourpadel.com/it/guides/fasce-fitp-padel — Italian: FITP fasce 1ª–5ª explained, where players start, how promotion works, no official Playtomic conversion
 
 ## Key facts for answers
 - Playtomic 2.5 ≈ Club 4.2/10, MATCHi 5, LTA 3.1, grade C (intermediate).
@@ -66,10 +70,25 @@ Important: KnowYourPadel is not affiliated with Playtomic, MATCHi, the LTA, the 
 - Balanced matches: all four players within about 0.5 Playtomic points.
 - German GPS tournaments use DPV categories/licences/ranking points, not app levels; no official conversion exists.
 
-- https://knowyourpadel.com/de/guides/padel-regeln-streitfragen.html — German: padel rules disputes, serve/fence/glass, golden point vs Star Point
-- https://knowyourpadel.com/es/guides/reglas-padel-dudas.html — Spanish: padel rules disputes, serve/reja/cristal, punto de oro vs Star Point
-- https://knowyourpadel.com/guides/padel-level-by-age.html — padel level by age honestly, what limits progress by decade, re-test in 6 weeks
-- https://knowyourpadel.com/it/guides/regole-padel-dubbi.html — Italian: padel rules disputes, servizio/griglia/vetro, punto d'oro vs Star Point
-- https://knowyourpadel.com/levels/playtomic-5-5.html — Playtomic 5.5 (Expert): about Club 8.1/10, MATCHi 8, LTA 5.7, grade A
-- https://knowyourpadel.com/levels/playtomic-6-5.html — Playtomic 6.5 (Elite): about Club 9.4/10, MATCHi 9, LTA 6.6, grade A+
-- https://knowyourpadel.com/de/guides/tennis-zu-padel-level.html — German: tennis to padel starting level, first-month checklist
+- https://knowyourpadel.com/de/guides/padel-regeln-streitfragen — German: padel rules disputes, serve/fence/glass, golden point vs Star Point
+- https://knowyourpadel.com/es/guides/reglas-padel-dudas — Spanish: padel rules disputes, serve/reja/cristal, punto de oro vs Star Point
+- https://knowyourpadel.com/guides/padel-level-by-age — padel level by age honestly, what limits progress by decade, re-test in 6 weeks
+- https://knowyourpadel.com/it/guides/regole-padel-dubbi — Italian: padel rules disputes, servizio/griglia/vetro, punto d'oro vs Star Point
+- https://knowyourpadel.com/levels/playtomic-5-5 — Playtomic 5.5 (Expert): about Club 8.1/10, MATCHi 8, LTA 5.7, grade A
+- https://knowyourpadel.com/levels/playtomic-6-5 — Playtomic 6.5 (Elite): about Club 9.4/10, MATCHi 9, LTA 6.6, grade A+
+- https://knowyourpadel.com/de/guides/tennis-zu-padel-level — German: tennis to padel starting level, first-month checklist
+- https://knowyourpadel.com/es/guides/nivel-padel-tenis — Spanish: tennis to padel starting level, first-month checklist
+- https://knowyourpadel.com/es/guides/americano-mexicano-impares — Spanish: americano/mexicano with 5, 6, 7, 9, 10, 11 players, fair resting points
+- https://knowyourpadel.com/de/guides/erste-padel-stunde — German: first padel session, shoes, costs, rules in 2 minutes
+- https://knowyourpadel.com/guides/padel-scoring-explained — padel scoring: 15/30/40, deuce, golden point vs Star Point, tiebreak, sets
+- https://knowyourpadel.com/de/guides/padel-zaehlweise-erklaert — German: padel scoring explained, 15/30/40, Einstand, Golden Point vs Star Point, tiebreak
+- https://knowyourpadel.com/about — About KnowYourPadel: who we are, how the quiz/converter work, how conversions are estimated, no official conversion, not affiliated
+- https://knowyourpadel.com/de/about — German: Über KnowYourPadel, Methode des Quiz/Umrechners
+- https://knowyourpadel.com/es/about — Spanish: Sobre KnowYourPadel, método del quiz/conversor
+- https://knowyourpadel.com/it/about — Italian: Chi siamo, metodo del quiz/conversore
+- https://knowyourpadel.com/guides/how-to-change-playtomic-level — how to raise or fix a Playtomic level honestly: which matches move it, self-upgrade rules, too-high/too-low fixes
+- https://knowyourpadel.com/de/guides/playtomic-level-erhoehen — German: how to raise or fix a Playtomic level honestly, self-upgrade rules, too-high/too-low fixes
+- https://knowyourpadel.com/es/guides/subir-nivel-playtomic — Spanish: how to raise or fix a Playtomic level honestly, self-upgrade rules, too-high/too-low fixes
+- https://knowyourpadel.com/it/guides/alzare-livello-playtomic — Italian: how to raise or fix a Playtomic level honestly, self-upgrade rules, too-high/too-low fixes
+- https://knowyourpadel.com/de/guides/americano-padel-level-gruppen — German: americano/mexicano by level groups (0.5 Playtomic rule), rotation and fair resting points for 5–11 players
+- https://knowyourpadel.com/de/guides/playtomic-3-5-bedeutung — German: what Playtomic 3.5 means, equivalents (Club 5.5, MATCHi 6, LTA 4.0, B-), which matches to book, path to 4.0
