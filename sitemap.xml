@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://knowyourpadel.com/de/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://knowyourpadel.com/es/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/"/>
@@ -34,86 +34,86 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-1-5</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-1-5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-2-0</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-2-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-2-5</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-2-5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-3-0</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-3-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-3-5</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-3-5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-4-0</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-4-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-4-5</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-4-5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-5-0</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-5-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/playtomic-to-matchi</loc>
+    <loc>https://knowyourpadel.com/convert/playtomic-to-matchi.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/playtomic-to-lta</loc>
+    <loc>https://knowyourpadel.com/convert/playtomic-to-lta.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/playtomic-to-club-level</loc>
+    <loc>https://knowyourpadel.com/convert/playtomic-to-club-level.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/letter-grades-explained</loc>
+    <loc>https://knowyourpadel.com/convert/letter-grades-explained.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/german-dpv-gps-levels</loc>
+    <loc>https://knowyourpadel.com/convert/german-dpv-gps-levels.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://knowyourpadel.com/it/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/"/>
@@ -123,280 +123,280 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/why-playtomic-level-changed</loc>
+    <loc>https://knowyourpadel.com/guides/why-playtomic-level-changed.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/padel-rules-disputes</loc>
+    <loc>https://knowyourpadel.com/guides/padel-rules-disputes.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/americano-mexicano-odd-numbers</loc>
+    <loc>https://knowyourpadel.com/guides/americano-mexicano-odd-numbers.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/tennis-to-padel-level</loc>
+    <loc>https://knowyourpadel.com/guides/tennis-to-padel-level.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/which-side-drive-reves</loc>
+    <loc>https://knowyourpadel.com/guides/which-side-drive-reves.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/tournament-ready-checker</loc>
+    <loc>https://knowyourpadel.com/guides/tournament-ready-checker.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/first-padel-session</loc>
+    <loc>https://knowyourpadel.com/guides/first-padel-session.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/padel-racket-by-level</loc>
+    <loc>https://knowyourpadel.com/guides/padel-racket-by-level.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/bandeja-vibora-smash</loc>
+    <loc>https://knowyourpadel.com/guides/bandeja-vibora-smash.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/find-padel-partners</loc>
+    <loc>https://knowyourpadel.com/guides/find-padel-partners.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/padel-kit-elbow-checklist</loc>
+    <loc>https://knowyourpadel.com/guides/padel-kit-elbow-checklist.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/warum-playtomic-level-geaendert</loc>
+    <loc>https://knowyourpadel.com/de/guides/warum-playtomic-level-geaendert.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/por-que-cambio-mi-nivel-playtomic</loc>
+    <loc>https://knowyourpadel.com/es/guides/por-que-cambio-mi-nivel-playtomic.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/categoria-padel-playtomic</loc>
+    <loc>https://knowyourpadel.com/es/guides/categoria-padel-playtomic.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/it/guides/perche-livello-playtomic-cambiato</loc>
+    <loc>https://knowyourpadel.com/it/guides/perche-livello-playtomic-cambiato.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/glass-play-basics</loc>
+    <loc>https://knowyourpadel.com/guides/glass-play-basics.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/padel-regeln-streitfragen</loc>
+    <loc>https://knowyourpadel.com/de/guides/padel-regeln-streitfragen.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/reglas-padel-dudas</loc>
+    <loc>https://knowyourpadel.com/es/guides/reglas-padel-dudas.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/padel-level-by-age</loc>
+    <loc>https://knowyourpadel.com/guides/padel-level-by-age.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-1-0</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-6-0</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-1-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/it/guides/regole-padel-dubbi</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-5-5</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-6-0.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/levels/playtomic-6-5</loc>
+    <loc>https://knowyourpadel.com/it/guides/regole-padel-dubbi.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://knowyourpadel.com/levels/playtomic-5-5.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/tennis-zu-padel-level</loc>
+    <loc>https://knowyourpadel.com/levels/playtomic-6-5.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://knowyourpadel.com/de/guides/tennis-zu-padel-level.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/nivel-padel-tenis</loc>
+    <loc>https://knowyourpadel.com/es/guides/nivel-padel-tenis.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/americano-mexicano-impares</loc>
+    <loc>https://knowyourpadel.com/es/guides/americano-mexicano-impares.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/erste-padel-stunde</loc>
+    <loc>https://knowyourpadel.com/de/guides/erste-padel-stunde.html</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/padel-scoring-explained</loc>
+    <loc>https://knowyourpadel.com/guides/padel-scoring-explained.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/about</loc>
+    <loc>https://knowyourpadel.com/about.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/about</loc>
+    <loc>https://knowyourpadel.com/de/about.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/about</loc>
+    <loc>https://knowyourpadel.com/es/about.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/it/about</loc>
+    <loc>https://knowyourpadel.com/it/about.html</loc>
     <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://knowyourpadel.com/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://knowyourpadel.com/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://knowyourpadel.com/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://knowyourpadel.com/it/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://knowyourpadel.com/about.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/it/guides/fasce-fitp-padel</loc>
+    <loc>https://knowyourpadel.com/it/guides/fasce-fitp-padel.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/guides/how-to-change-playtomic-level</loc>
+    <loc>https://knowyourpadel.com/guides/how-to-change-playtomic-level.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/playtomic-level-erhoehen</loc>
+    <loc>https://knowyourpadel.com/de/guides/playtomic-level-erhoehen.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/es/guides/subir-nivel-playtomic</loc>
+    <loc>https://knowyourpadel.com/es/guides/subir-nivel-playtomic.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/it/guides/alzare-livello-playtomic</loc>
+    <loc>https://knowyourpadel.com/it/guides/alzare-livello-playtomic.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/padel-zaehlweise-erklaert</loc>
+    <loc>https://knowyourpadel.com/de/guides/padel-zaehlweise-erklaert.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/americano-padel-level-gruppen</loc>
+    <loc>https://knowyourpadel.com/de/guides/americano-padel-level-gruppen.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/de/guides/playtomic-3-5-bedeutung</loc>
+    <loc>https://knowyourpadel.com/de/guides/playtomic-3-5-bedeutung.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://knowyourpadel.com/convert/playtomic-to-padellevels</loc>
+    <loc>https://knowyourpadel.com/convert/playtomic-to-padellevels.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://knowyourpadel.com/guides/club-grouping-checker</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

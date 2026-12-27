@@ -75,13 +75,13 @@
 </script>
 <style>
 :root{
- --bg:#eef4ee; --bg2:#ffffff; --card:#ffffff; --ink:#10231a; --muted:#3f5548;--focus:#0c4a2e; --line:#d9e6da;
+ --bg:#eef4ee; --bg2:#ffffff; --card:#ffffff; --ink:#10231a; --muted:#5a6d62; --line:#d9e6da;
  --green:#0c4a2e; --green2:#083620; --lime:#c8f04a; --lime-ink:#1a2b0a; --accent:#0c4a2e;
  --gold:#ffb81c; --radius:18px; --shadow:0 10px 30px rgba(8,54,32,.10);
  color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
- :root{ --bg:#0a1a12; --bg2:#0f2419; --card:#122a1e; --ink:#eef7ee; --muted:#a7bcae; --line:#234033; --green:#c8f04a; --accent:#c8f04a; --focus:#c8f04a; --shadow:0 10px 30px rgba(0,0,0,.35); color-scheme:dark; }
+ :root{ --bg:#0a1a12; --bg2:#0f2419; --card:#122a1e; --ink:#eef7ee; --muted:#a7bcae; --line:#234033; --green:#c8f04a; --accent:#c8f04a; --shadow:0 10px 30px rgba(0,0,0,.35); color-scheme:dark; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -93,7 +93,7 @@ button{min-height:48px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 .topbar{position:sticky;top:0;z-index:50;background:rgba(10,35,22,.96);backdrop-filter:blur(8px);color:#fff}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
-.logo{font-family:'Barlow Condensed';font-weight:800;font-size:clamp(19px,5.5vw,26px);letter-spacing:.03em;white-space:nowrap;text-decoration:none;color:#fff;line-height:1;display:inline-flex;align-items:center;gap:10px}.logo img{width:38px;height:38px;border-radius:10px;display:block}
+.logo{font-family:'Barlow Condensed';font-weight:800;font-size:26px;letter-spacing:.03em;text-decoration:none;color:#fff;line-height:1;display:inline-flex;align-items:center;gap:10px}.logo img{width:38px;height:38px;border-radius:10px;display:block}
 .logo span{color:var(--lime)}
 .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .nav a{color:#d9ecd9;text-decoration:none;font-weight:600;font-size:14px;padding:10px 10px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px}
@@ -105,9 +105,9 @@ button{min-height:48px}
 .hero{position:relative;background:var(--green2);color:#fff;overflow:hidden}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,30,18,.92) 0%,rgba(5,30,18,.72) 52%,rgba(5,30,18,.25) 100%)}
-.hero-in{position:relative;padding:56px 18px 48px;max-width:680px}
+.hero-in{position:relative;padding:56px 0 48px;max-width:680px}
 .pill{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--lime-ink);font-weight:800;font-size:13px;padding:7px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
-.hero h1{font-size:clamp(33px,11vw,92px);margin:16px 0 10px;font-weight:800}
+.hero h1{font-size:clamp(44px,12vw,92px);margin:16px 0 10px;font-weight:800}
 .hero h1 em{font-style:normal;color:var(--lime)}
 .hero p{font-size:19px;color:#e6f2e6;max-width:560px;margin:0 0 22px}
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
@@ -154,7 +154,7 @@ section{padding:52px 0}
 .conv-top label{font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.04em}
 .conv-val{font-family:'Barlow Condensed';font-size:34px;font-weight:800;color:var(--green)}
 @media (prefers-color-scheme: dark){.conv-val{color:var(--lime)}}
-input[type=range]{width:100%;height:44px;accent-color:var(--green);cursor:pointer}
+input[type=range]{width:100%;height:44px;accent-color:#0c4a2e;cursor:pointer}
 select{width:100%;min-height:52px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:17px;font-weight:700;padding:10px 12px}
 /* Table */
 .table-wrap{display:grid;gap:10px}
@@ -196,9 +196,9 @@ footer{background:#07271a;color:#cfe3cf;padding:36px 0 46px}
 footer a{color:var(--lime)}
 .note{font-size:13px;color:var(--muted)}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);background:#10231a;color:#fff;padding:12px 18px;border-radius:999px;font-weight:700;z-index:99;box-shadow:var(--shadow)}
-:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
-a:visited:not(.btn){color:inherit}.nav a:visited{color:#d9ecd9}footer a:visited{color:var(--lime)}a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}section[id]{scroll-margin-top:96px}@media(max-width:700px){section[id]{scroll-margin-top:262px}}footer,p,li,h2,h3{overflow-wrap:anywhere}</style>
+</style>
 <meta property="og:image" content="https://knowyourpadel.com/logo.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"KnowYourPadel","url":"https://knowyourpadel.com/","logo":"https://knowyourpadel.com/logo.svg"}</script>
 </head>
@@ -222,7 +222,7 @@ a:visited:not(.btn){color:inherit}.nav a:visited{color:#d9ecd9}footer a:visited{
  <div class="hero-shade"></div>
  <div class="wrap hero-in">
   <span class="pill" data-i18n="hero.pill">Free quiz · No sign-up · 2 minutes</span>
-  <h1 data-i18n-html="hero.h1">What padel level <em>am I?</em></h1>
+  <h1 data-i18n-html="hero.h1">Che livello di padel <em>ho?</em></h1>
   <p data-i18n-html="hero.p">Your app says 3.5. Your club asks for a 6 out of 10. A tournament wants a letter. Take one short quiz and get your level in <strong>every system at once</strong> — so you always book the right match.</p>
   <div class="cta-row">
    <a class="btn btn-lime" href="#quiz" data-i18n="hero.cta1">Start the free quiz →</a>
@@ -385,7 +385,7 @@ a:visited:not(.btn){color:inherit}.nav a:visited{color:#d9ecd9}footer a:visited{
  </div>
 </section>
 
- <!-- PLAYER GUIDES IT --> <section style="padding-top:8px">  <div class="wrap">   <div class="card">    <h2>Guide per giocatori</h2>    <p>Risposte brevi e semplici alle domande di cui i giocatori discutono davvero:</p>    <p><a href="/it/guides/perche-livello-playtomic-cambiato">Perché è cambiato il mio livello Playtomic?</a> · <a href="/it/guides/alzare-livello-playtomic">Come alzare il tuo livello Playtomic</a> · <a href="/it/guides/regole-padel-dubbi">Regole del padel: dubbi risolti</a> · <a href="/it/guides/fasce-fitp-padel">Fasce FITP: cosa sono e come si sale</a></p>   </div>  </div> </section>  <!-- FOR CLUBS -->
+ <!-- PLAYER GUIDES IT --> <section style="padding-top:8px">  <div class="wrap">   <div class="card">    <h2>Guide per giocatori</h2>    <p>Risposte brevi e semplici alle domande di cui i giocatori discutono davvero:</p>    <p><a href="/it/guides/perche-livello-playtomic-cambiato.html">Perché è cambiato il mio livello Playtomic?</a> · <a href="/it/guides/alzare-livello-playtomic.html">Come alzare il tuo livello Playtomic</a> · <a href="/it/guides/regole-padel-dubbi.html">Regole del padel: dubbi risolti</a> · <a href="/it/guides/fasce-fitp-padel.html">Fasce FITP: cosa sono e come si sale</a></p>   </div>  </div> </section>  <!-- FOR CLUBS -->
 <section id="clubs" style="padding-top:8px">
  <div class="wrap">
   <div class="card" style="background:var(--green2);color:#fff;border-color:transparent">
@@ -452,12 +452,12 @@ a:visited:not(.btn){color:inherit}.nav a:visited{color:#d9ecd9}footer a:visited{
  <div class="wrap">
   <div style="font-family:'Barlow Condensed';font-size:28px;font-weight:800;color:#fff;display:flex;align-items:center;gap:10px"><img src="/logo.svg" alt="KnowYourPadel logo" width="40" height="40" style="border-radius:10px">KNOW<span style="color:var(--lime)">YOUR</span>PADEL</div>
   <p style="max-width:640px" data-i18n="footer.p">KnowYourPadel.com — the free padel level quiz &amp; converter. Level conversions are a guide, not an official ruling. The quiz, converter and Level Up plan are all free.</p>
-  <p><a href="#quiz" data-i18n="footer.f1">Take the quiz</a> · <a href="#converter" data-i18n="footer.f2">Converter</a> · <a href="#levels" data-i18n="footer.f3">All levels</a> · <a href="#guides" data-i18n="footer.f5">Level guides</a> · <a href="#clubs" data-i18n="footer.f6">For clubs</a> · <a href="#plan" data-i18n="footer.f4">Level Up plan</a> · <a href="/it/about">Chi siamo e metodo</a></p>
+  <p><a href="#quiz" data-i18n="footer.f1">Take the quiz</a> · <a href="#converter" data-i18n="footer.f2">Converter</a> · <a href="#levels" data-i18n="footer.f3">All levels</a> · <a href="#guides" data-i18n="footer.f5">Level guides</a> · <a href="#clubs" data-i18n="footer.f6">For clubs</a> · <a href="#plan" data-i18n="footer.f4">Level Up plan</a> · <a href="/it/about.html">Chi siamo e metodo</a></p>
   <p class="note" style="color:#a7bcae" data-i18n="footer.install">Tip: on your phone, use “Add to Home Screen” in your browser menu to keep KnowYourPadel one tap away at the club — the quiz works like an app.</p>
  </div>
 <p>Segui KnowYourPadel: <a href="https://www.instagram.com/knowyourpadel" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/knowyourpadel" rel="me noopener" target="_blank">Facebook</a> · <a href="https://www.linkedin.com/company/knowyourpadel" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://www.threads.net/@knowyourpadel" rel="me noopener" target="_blank">Threads</a></p></footer>
-<section style="max-width:880px;margin:0 auto;padding:36px 18px"><h2>Che livello di padel ho? Quiz, convertitore e tutti i livelli a confronto</h2><p>La tua app dice 3.5, il tuo circolo chiede un 6 su 10 e un torneo vuole una lettera — KnowYourPadel traduce il tuo livello di padel in ogni sistema: Playtomic (0–7), scala del circolo (1–10), MATCHi, LTA e lettere. Fai il quiz gratuito di 2 minuti in alto in questa pagina o usa il convertitore. Come orientamento: Playtomic 2.5 corrisponde circa a Club 4.2, MATCHi 5, LTA 3.1 e lettera C; Playtomic 3.5 circa a Club 5.5, MATCHi 6, LTA 4.0 e lettera B−; Playtomic 4.5 circa a Club 6.8, MATCHi 7, LTA 4.9 e lettera B+.</p><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Playtomic</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Club /10</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">MATCHi</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">LTA</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Lettera</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--line)">Livello</th></tr></thead><tbody><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>E</td><td>Principiante assoluto</td></tr><tr><td>0.5</td><td>1.6</td><td>2</td><td>1.4</td><td>D−</td><td>Principiante</td></tr><tr><td>1</td><td>2.3</td><td>3</td><td>1.9</td><td>D</td><td>Principiante</td></tr><tr><td>1.5</td><td>2.9</td><td>3</td><td>2.3</td><td>D+</td><td>In miglioramento</td></tr><tr><td>2</td><td>3.6</td><td>4</td><td>2.7</td><td>C−</td><td>In miglioramento</td></tr><tr><td>2.5</td><td>4.2</td><td>5</td><td>3.1</td><td>C</td><td>Intermedio</td></tr><tr><td>3</td><td>4.9</td><td>5</td><td>3.6</td><td>C+</td><td>Intermedio</td></tr><tr><td>3.5</td><td>5.5</td><td>6</td><td>4</td><td>B−</td><td>Intermedio+</td></tr><tr><td>4</td><td>6.1</td><td>6</td><td>4.4</td><td>B</td><td>Avanzato</td></tr><tr><td>4.5</td><td>6.8</td><td>7</td><td>4.9</td><td>B+</td><td>Avanzato</td></tr><tr><td>5</td><td>7.4</td><td>8</td><td>5.3</td><td>A−</td><td>Avanzato+</td></tr><tr><td>5.5</td><td>8.1</td><td>8</td><td>5.7</td><td>A</td><td>Esperto</td></tr><tr><td>6</td><td>8.7</td><td>9</td><td>6.1</td><td>A</td><td>Esperto</td></tr><tr><td>6.5</td><td>9.4</td><td>9</td><td>6.6</td><td>A+</td><td>Élite</td></tr><tr><td>7</td><td>10</td><td>10</td><td>7</td><td>Pro</td><td>Professionista</td></tr></tbody></table></div><p style="font-size:14px;opacity:.75">KnowYourPadel non è affiliato a Playtomic, MATCHi, alla LTA o a qualsiasi federazione o piattaforma di prenotazione. Non esiste una conversione ufficiale tra i sistemi di livello — tutti i valori sono stime pratiche basate sulle descrizioni di abilità, per aiutarti a prenotare partite equilibrate. Per i tornei, conferma sempre la categoria con l'organizzatore o il circolo.</p><p>Approfondimenti: <a href="/levels/playtomic-3-5">Playtomic 3.5 spiegato</a> · <a href="/convert/playtomic-to-matchi">Playtomic in MATCHi</a> · <a href="/">English version</a></p></section>
-<nav id="kyp-explore" style="max-width:880px;margin:0 auto;padding:24px 18px;font-size:15px"><strong>Level guides:</strong> <a href="/levels/playtomic-1-5">Playtomic 1.5</a> · <a href="/levels/playtomic-2-0">Playtomic 2</a> · <a href="/levels/playtomic-2-5">Playtomic 2.5</a> · <a href="/levels/playtomic-3-0">Playtomic 3</a> · <a href="/levels/playtomic-3-5">Playtomic 3.5</a> · <a href="/levels/playtomic-4-0">Playtomic 4</a> · <a href="/levels/playtomic-4-5">Playtomic 4.5</a> · <a href="/levels/playtomic-5-0">Playtomic 5</a><br><strong>Converters:</strong> <a href="/convert/playtomic-to-matchi">Playtomic to MATCHi</a> · <a href="/convert/playtomic-to-lta">Playtomic to LTA</a> · <a href="/convert/playtomic-to-club-level">Playtomic to club level (1–10)</a> · <a href="/convert/letter-grades-explained">Padel letter grades explained</a> · <a href="/convert/german-dpv-gps-levels">German DPV / GPS levels</a><br><a href="/de/">Deutsch</a> · <a href="/es/">Español</a></nav>
+<section style="max-width:880px;margin:0 auto;padding:36px 18px"><h2>Che livello di padel ho? Quiz, convertitore e tutti i livelli a confronto</h2><p>La tua app dice 3.5, il tuo circolo chiede un 6 su 10 e un torneo vuole una lettera — KnowYourPadel traduce il tuo livello di padel in ogni sistema: Playtomic (0–7), scala del circolo (1–10), MATCHi, LTA e lettere. Fai il quiz gratuito di 2 minuti in alto in questa pagina o usa il convertitore. Come orientamento: Playtomic 2.5 corrisponde circa a Club 4.2, MATCHi 5, LTA 3.1 e lettera C; Playtomic 3.5 circa a Club 5.5, MATCHi 6, LTA 4.0 e lettera B−; Playtomic 4.5 circa a Club 6.8, MATCHi 7, LTA 4.9 e lettera B+.</p><div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">Playtomic</th><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">Club /10</th><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">MATCHi</th><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">LTA</th><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">Lettera</th><th style="text-align:left;padding:8px;border-bottom:1px solid #ccc">Livello</th></tr></thead><tbody><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>E</td><td>Principiante assoluto</td></tr><tr><td>0.5</td><td>1.6</td><td>2</td><td>1.4</td><td>D−</td><td>Principiante</td></tr><tr><td>1</td><td>2.3</td><td>3</td><td>1.9</td><td>D</td><td>Principiante</td></tr><tr><td>1.5</td><td>2.9</td><td>3</td><td>2.3</td><td>D+</td><td>In miglioramento</td></tr><tr><td>2</td><td>3.6</td><td>4</td><td>2.7</td><td>C−</td><td>In miglioramento</td></tr><tr><td>2.5</td><td>4.2</td><td>5</td><td>3.1</td><td>C</td><td>Intermedio</td></tr><tr><td>3</td><td>4.9</td><td>5</td><td>3.6</td><td>C+</td><td>Intermedio</td></tr><tr><td>3.5</td><td>5.5</td><td>6</td><td>4</td><td>B−</td><td>Intermedio+</td></tr><tr><td>4</td><td>6.1</td><td>6</td><td>4.4</td><td>B</td><td>Avanzato</td></tr><tr><td>4.5</td><td>6.8</td><td>7</td><td>4.9</td><td>B+</td><td>Avanzato</td></tr><tr><td>5</td><td>7.4</td><td>8</td><td>5.3</td><td>A−</td><td>Avanzato+</td></tr><tr><td>5.5</td><td>8.1</td><td>8</td><td>5.7</td><td>A</td><td>Esperto</td></tr><tr><td>6</td><td>8.7</td><td>9</td><td>6.1</td><td>A</td><td>Esperto</td></tr><tr><td>6.5</td><td>9.4</td><td>9</td><td>6.6</td><td>A+</td><td>Élite</td></tr><tr><td>7</td><td>10</td><td>10</td><td>7</td><td>Pro</td><td>Professionista</td></tr></tbody></table></div><p style="font-size:14px;opacity:.75">KnowYourPadel non è affiliato a Playtomic, MATCHi, alla LTA o a qualsiasi federazione o piattaforma di prenotazione. Non esiste una conversione ufficiale tra i sistemi di livello — tutti i valori sono stime pratiche basate sulle descrizioni di abilità, per aiutarti a prenotare partite equilibrate. Per i tornei, conferma sempre la categoria con l'organizzatore o il circolo.</p><p>Approfondimenti: <a href="/levels/playtomic-3-5.html">Playtomic 3.5 spiegato</a> · <a href="/convert/playtomic-to-matchi.html">Playtomic in MATCHi</a> · <a href="/">English version</a></p></section>
+<nav id="kyp-explore" style="max-width:880px;margin:0 auto;padding:24px 18px;font-size:15px"><strong>Level guides:</strong> <a href="/levels/playtomic-1-5.html">Playtomic 1.5</a> · <a href="/levels/playtomic-2-0.html">Playtomic 2</a> · <a href="/levels/playtomic-2-5.html">Playtomic 2.5</a> · <a href="/levels/playtomic-3-0.html">Playtomic 3</a> · <a href="/levels/playtomic-3-5.html">Playtomic 3.5</a> · <a href="/levels/playtomic-4-0.html">Playtomic 4</a> · <a href="/levels/playtomic-4-5.html">Playtomic 4.5</a> · <a href="/levels/playtomic-5-0.html">Playtomic 5</a><br><strong>Converters:</strong> <a href="/convert/playtomic-to-matchi.html">Playtomic to MATCHi</a> · <a href="/convert/playtomic-to-lta.html">Playtomic to LTA</a> · <a href="/convert/playtomic-to-club-level.html">Playtomic to club level (1–10)</a> · <a href="/convert/letter-grades-explained.html">Padel letter grades explained</a> · <a href="/convert/german-dpv-gps-levels.html">German DPV / GPS levels</a><br><a href="/de/">Deutsch</a> · <a href="/es/">Español</a></nav>
 
 <canvas id="shareCanvas" width="1080" height="1080" class="hidden"></canvas>
 <div id="toast" class="toast hidden" role="status"></div>
